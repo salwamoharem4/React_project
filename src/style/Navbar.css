@@ -1,0 +1,42 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 99%;
+    background-color: rgba(34, 34, 34, 0.95);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 10px;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(8px);
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+    padding: 6px 0;
+}
+
+.links a:hover {
+    color: #00bcd4;
+}
